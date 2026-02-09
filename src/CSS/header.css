@@ -1,0 +1,38 @@
+.containerHeader {
+  background-color: #5b9763;
+  color: white;
+  padding: 15px 30px;
+  align-items: center;
+  width: 100%;
+}
+
+.navHeader {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logoHeader {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.logoImagem {
+  font-weight: bold;
+  font-size: 30px;
+}
+.textoLogo {
+  font-size: 24px;
+  font-weight: bold;
+}
+.containerMenuHeader {
+  margin-left: auto;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+.menu {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+}
