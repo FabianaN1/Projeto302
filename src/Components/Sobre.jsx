@@ -3,7 +3,7 @@ import "/src/CSS/sobre.css";
 
 function Sobre() {
   return (
-    <section className="containerSobre">
+    <section className="containerSobre" id="sobre">
       <h2 className="tituloSobre">Nossa Equipe</h2>
       <p className="paragrafoSobre">
         Somos uma equipe dedicada a oferecer os melhores produtos e serviços aos

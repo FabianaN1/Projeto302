@@ -10,7 +10,7 @@
 }
 
 .imagemCard {
-  width: 100%;
+  width: 200px;
   height: 150px;
   object-fit: cover;
   border-radius: 4px;
