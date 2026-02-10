@@ -5,6 +5,7 @@ import Produtos from "./Components/Produtos";
 import Sobre from "./Components/Sobre";
 import Contato from "./Components/Contato";
 import Footer from "./Components/Footer";
+import "/src/CSS/global.css";
 
 function App() {
   return (
@@ -16,8 +17,8 @@ function App() {
       <main>
         <Inicio />
         <Produtos />
-        <Sobre />
         <Contato />
+        <Sobre />
       </main>
 
       <footer>

@@ -3,9 +3,6 @@ import "/src/CSS/header.css";
 function Header() {
   return (
     <header className="containerHeader" id="header">
-      <div className="tituloHeader">
-        <h1>Welcome to My App</h1>
-      </div>
       <div className="navHeader">
         <div className="logoHeader">
           <span className="logoImagem">LogoTipo</span>
@@ -15,11 +12,15 @@ function Header() {
           <a href="#inicio" className="menu">
             Inicio
           </a>
-          <a href="#produtos" classname>
+          <a href="#produtos" className="menu">
             Produtos
-          </a>{" "}
-          <a href="#contato">Contato</a>
-          <a href="#sobre">Sobre</a>
+          </a>
+          <a href="#contato" className="menu">
+            Contato
+          </a>
+          <a href="#sobre" className="menu">
+            Sobre
+          </a>
         </nav>
       </div>
     </header>

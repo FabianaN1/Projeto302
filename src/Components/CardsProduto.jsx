@@ -10,8 +10,10 @@ function CardsProduto() {
       />
 
       <h3 className="descricaoCard">Produtos Selecionados</h3>
-      <span className="precoCard">R$ 199.90</span>
-      <button className="botaoCard">Comprar</button>
+      <div className="containerPrecoBotao">
+        <span className="precoCard">R$ 199.90</span>
+        <button className="botaoCard">Comprar</button>
+      </div>
     </div>
   );
 }

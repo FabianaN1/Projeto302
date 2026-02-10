@@ -1,4 +1,5 @@
 import React from "react";
+import "/src/CSS/footer.css";
 
 function Footer() {
   return (
